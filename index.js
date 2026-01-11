@@ -22,15 +22,14 @@ createApp({
 	setup() {
 		// --- DATI ---
 
-		// SVG Base64 (Planimetria Ufficio Semplificata)
+
 		const svgWidth = 1000;
 		const svgHeight = 800;
 		const extent = [0, 0, svgWidth, svgHeight]
 
-		// const svgUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgXml);
+		// SVG Base64 (Planimetria Ufficio Semplificata)
 		// const svgUrl = './map.svg';
 		const svgUrl = './tiger.svg';
-		// const svgUrl = 'https://upload.wikimedia.org/wikipedia/commons/f/fd/Ghostscript_Tiger.svg';
 
 		// Stato Reattivo
 		const people = ref([
