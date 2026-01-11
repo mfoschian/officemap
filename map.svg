@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 ${svgWidth} ${svgHeight}">
+                    <rect width="100%" height="100%" fill="#ffffff"/>
+                    <g stroke="#334155" stroke-width="4" fill="#f1f5f9">
+                        <!-- Perimetro -->
+                        <rect x="50" y="50" width="900" height="700" />
+                        <!-- Stanze Sinistra -->
+                        <rect x="50" y="50" width="250" height="200" />
+                        <text x="175" y="150" font-family="Arial" font-size="20" fill="#94a3b8" text-anchor="middle">Ufficio A</text>
+                        <rect x="50" y="250" width="250" height="200" />
+                        <text x="175" y="350" font-family="Arial" font-size="20" fill="#94a3b8" text-anchor="middle">Ufficio B</text>
+                        <rect x="50" y="450" width="250" height="300" />
+                        <text x="175" y="600" font-family="Arial" font-size="20" fill="#94a3b8" text-anchor="middle">Sala Riunioni</text>
+                        <!-- Stanze Destra -->
+                        <rect x="700" y="50" width="250" height="350" />
+                        <text x="825" y="225" font-family="Arial" font-size="20" fill="#94a3b8" text-anchor="middle">Open Space</text>
+                        <rect x="700" y="400" width="250" height="350" />
+                        <text x="825" y="575" font-family="Arial" font-size="20" fill="#94a3b8" text-anchor="middle">Mensa / Relax</text>
+                        <!-- Corridoio -->
+                        <text x="500" y="700" font-family="Arial" font-size="30" fill="#e2e8f0" text-anchor="middle" transform="rotate(-90 500 700)">CORRIDOIO</text>
+                    </g>
+                </svg>

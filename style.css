@@ -1,0 +1,41 @@
+/* Styling personalizzato per la mappa */
+#map {
+	width: 100%;
+	height: 100%;
+	background-color: #f0f4f8;
+	/* Colore di sfondo leggero */
+	cursor: default;
+}
+
+/* Styling per il popup (Overlay) */
+.ol-popup {
+	position: absolute;
+	background-color: white;
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+	padding: 10px;
+	border-radius: 8px;
+	border: 1px solid #cccccc;
+	bottom: 15px;
+	left: -50px;
+	min-width: 200px;
+	display: none;
+	/* Nascosto di default */
+	z-index: 1000;
+}
+
+.ol-popup::after {
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: 50px;
+	margin-left: -5px;
+	border-width: 5px;
+	border-style: solid;
+	border-color: white transparent transparent transparent;
+}
+
+/* Nascondiamo i controlli di zoom default per pulizia */
+.ol-zoom {
+	top: .5em;
+	left: .5em;
+}
