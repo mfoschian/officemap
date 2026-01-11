@@ -28,8 +28,8 @@ createApp({
 		const extent = [0, 0, svgWidth, svgHeight]
 
 		// const svgUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgXml);
-		const svgUrl = './map.svg';
-		// const svgUrl = './tiger.svg';
+		// const svgUrl = './map.svg';
+		const svgUrl = './tiger.svg';
 		// const svgUrl = 'https://upload.wikimedia.org/wikipedia/commons/f/fd/Ghostscript_Tiger.svg';
 
 		// Stato Reattivo
@@ -90,9 +90,9 @@ createApp({
 					center: geometry.getCoordinates(),
 					duration: 500,
 					zoom: 2.5
-				});
+				}, () => showPopup(feature));
 
-				showPopup(feature);
+				// showPopup(feature);
 			}
 		};
 
@@ -151,12 +151,8 @@ createApp({
 				})
 			});
 
-
-
-
-
-				// 3. Layer Vettoriale per le Persone
-				vectorSource = new OlVectorSource();
+			// 3. Layer Vettoriale per le Persone
+			vectorSource = new OlVectorSource();
 
 			people.value.forEach(p => {
 				// USARE toRaw(p) è fondamentale qui:
@@ -192,11 +188,8 @@ createApp({
 				overlays: [popupOverlay],
 				view: new OlView({
 					projection: projection,
-					// center: [svgWidth / 2, svgHeight / 2],
-					//center: ol.extent.getCenter([svgWidth / 2, svgHeight / 2]),
 					center: ol.extent.getCenter(extent),
 					zoom: 1.5,
-					// zoom: 0,
 					maxZoom: 4,
 					minZoom: 1
 				}),
